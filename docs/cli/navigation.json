@@ -40,7 +40,8 @@
       "docs/cli/schematics/project",
       "docs/cli/schematics/component",
       "docs/cli/schematics/system",
-      "docs/cli/schematics/plugin"
+      "docs/cli/schematics/plugin",
+      "docs/cli/schematics/template"
     ]
   }
 ]
